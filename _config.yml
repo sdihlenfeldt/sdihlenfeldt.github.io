@@ -11,7 +11,7 @@ title                    : "Home"
 title_separator          : "-"
 name                     : &name "Samuel D. Ihlenfeldt"
 description              : &description "Ph.D., Quantitative Methods in Education"
-url                      : https://sdihlenfeldt.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://www.sdihlenfeldt.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sdihlenfeldt/sdihlenfeldt.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : 
   google:
     tracking_id          :
 
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Samuel D. Ihlenfeldt"
   avatar           : "bio-photo-square.jpg"
-  bio              : "Ph.D. Candidate in Educational Measurement"
+  bio              : "Ph.D., Quantitative Methods in Education"
   location         : "University of Minnesota"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?view_op=list_works&hl=en&user=lgn8vrwAAAAJ&gmla=AJsN-F5c5gXgK_5CyM7VDN43QDlz--2cBZ2SqwD64iP36AjqeDqvwUoEt9VJNF7rt8eC0gBUaMhhcLmDCcMjK7kXXSUISt9LeM9uirO-RVC-wUGEBqfCMYk"
-  email            : "ihlen010@umn.edu"
+  email            : "sam.ihlenfeldt@gmail.com"
   researchgate     : 
   uri              :
   bitbucket        :
@@ -102,14 +102,14 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "https://www.linkedin.com/in/samuel-ihlenfeldt/"
   orcid            : "https://orcid.org/0000-0003-3642-8407"
   pinterest        :
   soundcloud       :
   stackoverflow    : 
   steam            :
   tumblr           :
-  twitter          : "SDIhlenfeldt"
+  twitter          : 
   vine             :
   weibo            :
   xing             :
