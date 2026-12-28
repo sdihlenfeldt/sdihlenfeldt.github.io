@@ -15,12 +15,16 @@ redirect_from:
 Education
 ======
 * B.A. in Statistics, Carleton College, 2014
-* Ph.D. in Educational Measurement, University of Minnesota, 2023 (expected)
+* Ph.D. in Educational Measurement, University of Minnesota, 2025
   * Advisor: Dr. Michael Rodriguez
 
 Professional experience
 ======
-* Research Associate
+* Contracted Psychometrician
+  * Carnegie Learning
+  * August 2025 – Present
+    
+* Postdoctoral Associate
   * Lyons Assessment Consulting
   * July 2023 – Present
 
@@ -83,8 +87,6 @@ Publications
   
 Conferences presentations and invited talks
 ======
-Select conference presentations and talks are listed here. For a full list, download my <a href="https://github.com/sdihlenfeldt/sdihlenfeldt.github.io/blob/master/files/Sam%20Ihlenfeldt%20CV.pdf?raw=true">CV</a>.
-
   <ul>{% for post in site.talks %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
