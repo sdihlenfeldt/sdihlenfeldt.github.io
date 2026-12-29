@@ -1,6 +1,5 @@
 ---
 permalink: /
-title: "Samuel D. Ihlenfeldt, Ph.D. | Psychometrics & Educational Measurement"
 excerpt: "Sam Ihlenfeldt (Samuel D. Ihlenfeldt, Ph.D.) is a psychometrician and educational measurement researcher specializing in fair assessment, score reporting, and quantitative methods."
 author_profile: true
 redirect_from: 
