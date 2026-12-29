@@ -20,9 +20,9 @@ If you are interested in score reporting and fair assessment, the following pape
 
 <p>Kannan, P., Zapata-Rivera, D., & Leibowitz, E. A. (2018). Interpretation of score reports by diverse subgroups of parents. <em>Educational Assessment, 23</em>(3), 173–194.</p>
 
-<p>Randall, J. (2021). “Color‐Neutral” Is Not a Thing: Redefining Construct Definition and Representation through a Justice‐Oriented Critical Antiracist Lens. <em>Educational Measurement: Issues and Practice, 40</em>(4), 82–90.</p>
+<p>Randall, J. (2021). “Color‐neutral” is not a thing: Redefining construct definition and representation through a justice‐oriented critical antiracist lens. <em>Educational Measurement: Issues and Practice, 40</em>(4), 82–90.</p>
    
-<p>Zapata-Rivera, D., & Katz, I. R. (2014). Keeping your audience in mind: Applying audience analysis to the design of interactive score reports. <em> Assessment in Education: Principles, Policy & Practice, 21</em>(4), 442–463.</p>
+<p>Zapata-Rivera, D., & Katz, I. R. (2014). Keeping your audience in mind: Applying audience analysis to the design of interactive score reports. <em>Assessment in Education: Principles, Policy & Practice, 21</em>(4), 442–463.</p>
   
 <p>Zenisky, A. L., & Hambleton, R. K. (2012). Developing test score reports that work: The process and best practices for effective communication. <em>Educational Measurement: Issues and Practice, 31</em>(2), 21–26.</p>
   
