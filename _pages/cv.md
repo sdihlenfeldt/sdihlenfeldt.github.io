@@ -1,11 +1,12 @@
 ---
 layout: archive
-title: "Curriculum Vitae"
+title: "Curriculum Vitae | Samuel D. Ihlenfeldt, Ph.D."
+excerpt: "Curriculum vitae of Sam Ihlenfeldt (Samuel D. Ihlenfeldt, Ph.D.), psychometrician and educational measurement researcher specializing in fair assessment and score reporting."
 permalink: /cv/
 author_profile: true
 redirect_from:
-  - /resume
-  - /curriculumvitae
+- /resume
+- /curriculumvitae
 ---
 
 {% include base_path %}
