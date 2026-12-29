@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Publications | Samuel D. Ihlenfeldt, Ph.D."
+title: "Publications"
 excerpt: "Publications of Sam Ihlenfeldt (Samuel D. Ihlenfeldt, Ph.D.), psychometrician and educational measurement researcher specializing in fair assessment and score reporting."
 permalink: /publications/
 author_profile: true
