@@ -3,8 +3,11 @@ title: "To What Degree Does Rapid Guessing Distort
 Aggregated Test Scores? A Meta-analytic
 Investigation"
 collection: publications
-permalink: /files/Paper4.pdf?raw=true
-excerpt: 'The present meta-analysis sought to quantify the average degree of aggregated test score distortion due to rapid guessing (RG). Included studies
+layout: publication
+cover: "Paper4-1.jpg"
+paperurl: "https://doi.org/10.1080/10627197.2022.2110465"
+allow_download: false
+abstract: 'The present meta-analysis sought to quantify the average degree of aggregated test score distortion due to rapid guessing (RG). Included studies
 group-administered a low-stakes cognitive assessment, identified RG via
 response times, and reported the rate of examinees engaging in RG, the
 percentage of RG responses observed, and/or the degree of score distortion
