@@ -1,9 +1,10 @@
 ---
+layout: publication
 title: "Are Accommodations for English Learners on State
 Accountability Assessments Evidence-Based? A Multistudy
 Systematic Review and Meta-Analysis"
-collection: publications
-layout: publication
+date: 2020-12-31
+venue: "Educational Measurement: Issues and Practice"
 cover: "Paper2-1.jpg"
 paperurl: "https://onlinelibrary.wiley.com/doi/10.1111/emip.12337"
 allow_download: false
@@ -20,7 +21,6 @@ effect sizes (<i>N</i> = 11,069), accommodations improved test performance by .1
 sampling design were found to moderate accommodation effectiveness; however, none of the accommodations investigated were 
 found to have intervention effects that were statistically different from zero. Overall, these results suggest that currently 
 employed EL test accommodations lack evidence of their effectiveness.'
-date: 2020-12-31
 venue: 'Educational Measurement: Issues and Practice'
 citation: 'Rios, J. A., Ihlenfeldt, S. D., & Chavez, C. (2020). 
 Are accommodations for English learners on state accountability assessments evidence-based? 
