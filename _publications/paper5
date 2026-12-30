@@ -1,11 +1,12 @@
 ---
+layout: publication
 title: "A Meta-analysis on the
 Predictive Validity of English
 Language Proficiency
 Assessments for College
 Admissions"
-collection: publications
-layout: publication
+date: 2022-02-02
+venue: 'Language Testing'
 cover: "Paper5-1.jpg"
 paperurl: "https://doi.org/10.1177/02655322221112364"
 allow_download: false
@@ -23,8 +24,6 @@ indicating that these findings held true across school type, school level, and p
 Although significant, the overall correlation was low; thus, practitioners are cautioned from using
 standardized English-language proficiency test scores in isolation in lieu of a holistic application
 review during the admissions process.'
-date: 2022-02-02
-venue: 'Language Testing'
 citation: 'Ihlenfeldt, S. D., & Rios, J. A. (2022). Do admissions English assessments predict success in
 higher education? A meta-analysis. <i>Language Testing</i>. Advanced online publication.
 <a href="https://doi.org/10.1177/02655322221112364">doi.org/10.1177/02655322221112364</a>'
