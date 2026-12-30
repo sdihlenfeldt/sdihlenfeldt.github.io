@@ -34,6 +34,101 @@
 @import "archive";
 @import "sidebar";
 
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.pub-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e2e6ea;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.pub-card__media {
+  display: block;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #f5f7f8;
+  border-bottom: 1px solid #e2e6ea;
+}
+
+.pub-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.pub-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0.9rem;
+}
+
+.pub-card__date {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: #6c757d;
+  margin-bottom: 0.35rem;
+}
+
+.pub-card__title {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin: 0 0 0.4rem;
+}
+
+.pub-card__title a {
+  text-decoration: none;
+}
+
+.pub-card__meta {
+  font-size: 0.82rem;
+  color: #555;
+  margin: 0 0 0.9rem;
+}
+
+.pub-card__actions {
+  margin-top: auto;
+}
+
+.pub-btn {
+  background-color: #1f8a8a;
+  border-color: #1f8a8a;
+  color: #fff;
+}
+
+.pub-detail-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.pub-detail-cover {
+  width: 210px;
+  max-width: 100%;
+  border: 1px solid #e2e6ea;
+}
+
+.pub-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
