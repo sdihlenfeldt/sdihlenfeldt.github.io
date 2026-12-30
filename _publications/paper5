@@ -5,8 +5,11 @@ Language Proficiency
 Assessments for College
 Admissions"
 collection: publications
-permalink: /files/Paper5.pdf?raw=true
-excerpt: 'For institutions where English is the primary language of instruction, English assessments for
+layout: publication
+cover: "Paper5-1.jpg"
+paperurl: "https://doi.org/10.1177/02655322221112364"
+allow_download: false
+abstract: 'For institutions where English is the primary language of instruction, English assessments for
 admissions such as the Test of English as a Foreign Language (TOEFL) and International English
 Language Testing System (IELTS) give admissions decision-makers a sense of a student’s skills
 in academic English. Despite this explicit purpose, these exams have also been used for the
