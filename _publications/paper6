@@ -1,11 +1,15 @@
 ---
+layout: publication
 title: "Enhancing Peer Review:
 Supporting Innovation in
 State Assessment Systems"
-collection: publications
+date: 2024-10-01
 publisher: "Lyons Assessment Consulting"
-permalink: /files/Paper6.pdf?raw=true
-excerpt: 'It has been almost a decade since the nation’s landmark education bill was reauthorized as the Every
+type: "Report"
+cover: "Paper6-1.jpg"
+download_file: "Paper6.pdf"
+allow_download: true
+abstract: 'It has been almost a decade since the nation’s landmark education bill was reauthorized as the Every
 Student Succeeds Act, which included a new provision authorizing states to pilot innovative assessment
 models “to meet the academic assessment and statewide accountability system requirements under Title I,
 Part A of the ESEA” (Office of Elementary and Secondary Education, Department of Education, 2016, p.
@@ -25,7 +29,6 @@ innovative models, the perception of peer review as a barrier persists. States a
 necessary resources and political capital into designing, developing, and piloting a new assessment
 program that has the potential of failing to meet the rigorous standards for quality prescribed by the peer
 review guidance.'
-date: 2024-10-01
 citation: 'Ihlenfeldt, S. D., Student, S., Lyons, S., Dadey, N., Forte, E., Winter, P. (2024). 
 <i>Enhancing peer review: Supporting innovation in state assessment systems.</i> Lyons Assessment Consulting & Foresight Law+Policy.'
 ---
