@@ -11,109 +11,62 @@ redirect_from:
 
 {% include base_path %}
 
-<a href="https://github.com/sdihlenfeldt/sdihlenfeldt.github.io/blob/master/files/Sam%20Ihlenfeldt%20CV.pdf?raw=true">Click here to download a current copy of my CV!</a> 
+<p><a class="btn btn--primary pub-btn" href="https://github.com/sdihlenfeldt/sdihlenfeldt.github.io/blob/master/files/Sam%20Ihlenfeldt%20CV.pdf?raw=true">Download Full CV (PDF)</a></p>
 
-Education
-======
-* B.A. in Statistics, Carleton College, 2014
-* Ph.D. in Educational Measurement, University of Minnesota, 2025
-  * Advisor: Dr. Michael Rodriguez
+<details class="cv-section" open>
+  <summary class="cv-section__header">Education</summary>
+  <div class="cv-section__content">
+    <ul>
+      <li><strong>Ph.D. in Educational Measurement</strong>, University of Minnesota, 2025<br>Advisor: Dr. Michael Rodriguez</li>
+      <li><strong>B.A. in Statistics</strong>, Carleton College, 2014</li>
+    </ul>
+  </div>
+</details>
 
-Professional experience
-======
-* Contracted Psychometrician
-  * Carnegie Learning
-  * August 2025 – Present
-    
-* Postdoctoral Associate
-  * Lyons Assessment Consulting
-  * July 2023 – Present
+<details class="cv-section">
+  <summary class="cv-section__header">Professional Experience</summary>
+  <div class="cv-section__content">
+    <ul>
+      <li><strong>Contracted Psychometrician</strong><br>Carnegie Learning &middot; August 2025 – Present</li>
+      <li><strong>Postdoctoral Associate</strong><br>Lyons Assessment Consulting &middot; July 2023 – Present</li>
+      <li><strong>Intern/Research Analyst</strong><br>Saint Paul Public Schools, Department of Research, Evaluation, and Assessment &middot; August 2022 – Present</li>
+      <li><strong>Intern/Contracted Worker</strong><br>John P. Yackel and Pearson Assessment Internship, Pearson (Clinical Assessment Division) &middot; August 2021 – Present</li>
+      <li><strong>Intern/Contracted Researcher</strong><br>Minnesota Department of Education, Statewide Testing Division (Roseville, MN) &middot; August 2020 – Present</li>
+      <li><strong>Graduate Student Researcher</strong><br>University of Minnesota, Department of Educational Psychology &middot; August 2017 – September 2020</li>
+    </ul>
+  </div>
+</details>
 
-* Intern/Research Analyst
-  * Saint Paul Public Schools
-  * Department of Research, Evaluation, and Assessment
-  * August 2022 – Present
+<details class="cv-section">
+  <summary class="cv-section__header">Professional Affiliations</summary>
+  <div class="cv-section__content">
+    <ul>
+      <li><strong>Improving Educational Measurement Practices Lab</strong><br>Advisor: Dr. Joseph Rios</li>
+      <li><strong>Minnesota Youth Development Research Group</strong><br>Advisor: Dr. Michael Rodriguez</li>
+      <li><strong>National Council on Measurement in Education (NCME)</strong></li>
+      <li><strong>American Educational Research Association (AERA)</strong><br>Division D</li>
+    </ul>
+  </div>
+</details>
 
-* Intern/Contracted Worker
-  * John P. Yackel and Pearson Assessment Internship
-  * Pearson
-  * Clinical Assessment Division
-  * August 2021 – Present
+<details class="cv-section">
+  <summary class="cv-section__header">Professional Service</summary>
+  <div class="cv-section__content">
+    <ul>
+      <li><strong>NCME Graduate Student Issues Committee</strong><br>April 2019 – April 2021</li>
+      <li><strong>NCME Social Media Ambassador</strong><br>April 2019 – April 2021</li>
+    </ul>
+  </div>
+</details>
 
-* Intern/Contracted Researcher
-  * Minnesota Department of Education, Roseville, MN
-  * Statewide Testing Division
-  * August 2020 – Present
-  
-* Graduate Student Researcher
-  * University of Minnesota
-  * Department of Educational Psychology
-  * August 2017 – September 2020
-  
-Teaching experience
-======
-* Visiting Instructor in Statistics
-  * Carleton College
-  * Introduction to Statistics 
-  * Spring 2021
-
-* Instructor of Record
-  * University of Minnesota, College of Education and Human Development
-  * Basic and Applied Statistics 
-  * Spring 2020, Fall 2020, Spring 2021
-
-* Teaching Assistant
-  * University of Minnesota, College of Education and Human Development
-  * Basic and Applied Statistics/Introductory Statistical Methods
-  * Fall 2018, Spring 2019, Fall 2019, Summer 2020
-
-Professional affiliations
-======
-* Improving Educational Measurement Practices Lab
-  * Advisor: Dr. Joseph Rios
-
-* Minnesota Youth Development Research Group
-  * Advisor: Dr. Michael Rodriguez
-
-* National Council on Measurement in Education 
-
-* American Educational Research Association
-  * Division D
-
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Conferences presentations and invited talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-
-Professional service
-=====
-* NCME Graduate Student Issues Committee
-  * April 2019 – April 2021
-
-* NCME Social Media Ambassador
-  * April 2019 – April 2021
-
-Awards and honors
-======
-* National Council on Measurement in Education (NCME) Mission Fund Grant Recipient
-  * NCME
-  * April 2022
-
-* College of Education and Human Development Hauge Fellowship
-  * University of Minnesota
-  * April 2021
-
-* Quantitative Methods in Education Teaching Award
-  * University of Minnesota
-  * May 2021
-
-* Quantitative Methods in Education Student Leadership Award
-  * University of Minnesota
-  * May 2020
+<details class="cv-section">
+  <summary class="cv-section__header">Awards and Honors</summary>
+  <div class="cv-section__content">
+    <ul>
+      <li><strong>National Council on Measurement in Education (NCME) Mission Fund Grant Recipient</strong><br>NCME &middot; April 2022</li>
+      <li><strong>College of Education and Human Development Hauge Fellowship</strong><br>University of Minnesota &middot; April 2021</li>
+      <li><strong>Quantitative Methods in Education Teaching Award</strong><br>University of Minnesota &middot; May 2021</li>
+      <li><strong>Quantitative Methods in Education Student Leadership Award</strong><br>University of Minnesota &middot; May 2020</li>
+    </ul>
+  </div>
+</details>
