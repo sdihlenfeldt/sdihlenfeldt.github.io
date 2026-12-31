@@ -131,3 +131,65 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+.cv-section {
+  border: 1px solid #e2e6ea;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+  background: #fff;
+  overflow: hidden;
+}
+
+.cv-section__header {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 0.85rem 1rem;
+  background-color: #f8f9fa;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cv-section__header::-webkit-details-marker {
+  display: none;
+}
+
+.cv-section__header::after {
+  content: "+";
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f8a8a;
+  line-height: 1;
+}
+
+.cv-section[open] .cv-section__header {
+  border-bottom: 1px solid #e2e6ea;
+}
+
+.cv-section[open] .cv-section__header::after {
+  content: "−";
+}
+
+.cv-section__header:hover {
+  background-color: #eef3f4;
+}
+
+.cv-section__content {
+  padding: 0.85rem 1.25rem;
+}
+
+.cv-section__content ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.cv-section__content li {
+  margin-bottom: 0.65rem;
+  line-height: 1.45;
+}
+
+.cv-section__content li:last-child {
+  margin-bottom: 0;
+}
